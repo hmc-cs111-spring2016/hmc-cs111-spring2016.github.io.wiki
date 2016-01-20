@@ -15,4 +15,6 @@
 - [[Language features, Part 2| Language-Features-2]] _scribed by_
 
 ## Resources
+- [[Assignment HOWTO| Assignment-HOWTO]]
+
 
