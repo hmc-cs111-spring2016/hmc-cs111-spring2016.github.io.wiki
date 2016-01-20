@@ -101,7 +101,7 @@ You'll then need to commit and push back to your GitHub fork.
   1. On the left-hand side, make sure it's the master for the assignment's repository
   1. On the right-hand side, make sure it's the master for your fork
   1. Click "Create pull request"
-  1. Edit the title of the pull request to give it a meaningful name (e.g., your name(s))
+  1. Use your name(s) for the title of the pull request
 
 You can keep updating your fork after you submit a pull request. All future updates to your GitHub repository (e.g., via pushes) will be tracked by the pull request.
 
