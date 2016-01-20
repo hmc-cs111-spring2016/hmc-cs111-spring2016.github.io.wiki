@@ -11,8 +11,8 @@
 - [[Extensibility: traits | Traits]] _scribed by_
 - [[Extensibility: Expression Problem | Expression-Problem]] _scribed by_
 - [[Language architecture and parsing | Architecture-and-Parsing]] _scribed by_
-- [[Language features, Part 1| Language-Features-1]] _scribed by_
-- [[Language features, Part 2| Language-Features-2]] _scribed by_
+- [[Models of computation | Models-of-computation]] _scribed by_
+- [[Lessons and plans | Lessons-and-plans]] _scribed by_
 
 ## Resources
 - [[Assignment HOWTO| Assignment-HOWTO]]
