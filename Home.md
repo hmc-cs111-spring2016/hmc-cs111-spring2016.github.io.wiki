@@ -3,8 +3,8 @@
 ## Class writeups
 - [[What is a DSL? | What-is-a-DSL?]] _scribed by_
 - [[Library design | Library-Design]] _scribed by_
-- [[Projects: Interviews | Projects:-Interviews]] _scribed by_
 - [[Scala intro | Scala-Intro]] _scribed by_
+- [[Projects: Interviews | Projects:-Interviews]] _scribed by_
 - [[Functional Scala | Functional-Scala]] _scribed by_
 - [[Internal control flow | Internal-Control-Flow]] _scribed by_
 - [[Object-oriented Scala | Object-Oriented-Scala]] _scribed by_
