@@ -1,6 +1,8 @@
 # CS 111: DSLs
 
 ## Class writeups
+_To sign up as a scribe, edit this page to add your name to a topic._
+
 - [[What is a DSL? | What-is-a-DSL?]] _scribed by_
 - [[Library design | Library-Design]] _scribed by_
 - [[Scala intro | Scala-Intro]] _scribed by_
