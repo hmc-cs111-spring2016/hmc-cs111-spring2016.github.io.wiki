@@ -4,7 +4,7 @@
 _To sign up as a scribe, edit this page and add your name to a topic._
 
 - [[What is a DSL? | What-is-a-DSL?]] _scribed by_
-- [[Library design | Library-Design]] _scribed by_
+- [[Library design | Library-Design]] _scribed by_ Emma Meersman
 - [[Scala intro | Scala-Intro]] _scribed by_
 - [[Projects: Interviews | Projects:-Interviews]] _scribed by_
 - [[Functional Scala | Functional-Scala]] _scribed by_
