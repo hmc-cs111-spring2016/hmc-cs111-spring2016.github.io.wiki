@@ -7,7 +7,7 @@ _To sign up as a scribe, edit this page and add your name to a topic._
 - [[Library design | Library-Design]] _scribed by_ Emma Meersman
 - [[Scala intro | Scala-Intro]] _scribed by_ Rebekah Justice
 - [[Projects: Interviews | Projects:-Interviews]] _scribed by_
-- [[Functional Scala | Functional-Scala]] _scribed by_
+- [[Functional Scala | Functional-Scala]] _scribed by_ William Chen
 - [[Internal control flow | Internal-Control-Flow]] _scribed by_
 - [[Object-oriented Scala | Object-Oriented-Scala]] _scribed by_ Milo Han
 - [[Extensibility: traits | Traits]] _scribed by_
