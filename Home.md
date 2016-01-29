@@ -13,7 +13,7 @@ _To sign up as a scribe, edit this page and add your name to a topic._
 - [[Extensibility: traits | Traits]] _scribed by_
 - [[Extensibility: Expression Problem | Expression-Problem]] _scribed by_
 - [[Language architecture and parsing | Architecture-and-Parsing]] _scribed by_
-- [[Models of computation | Models-of-computation]] _scribed by_
+- [[Models of computation | Models-of-computation]] _scribed by_ Joshua Landgraf
 - [[Lessons and plans | Lessons-and-plans]] _scribed by_
 
 ## Resources
