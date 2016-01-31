@@ -6,7 +6,7 @@ _To sign up as a scribe, edit this page and add your name to a topic._
 - [[What is a DSL? | What-is-a-DSL?]] _scribed by_ Josh Kutsko
 - [[Fluency | Fluency]] _scribed by_ Emma Meersman
 - [[Scala intro | Scala-Intro]] _scribed by_ Rebekah Justice
-- [[Projects: Interviews | Projects:-Interviews]] _scribed by_
+- [[Projects: Interviews | Projects:-Interviews]] _scribed by_ Josh Petrack
 - [[Functional Scala | Functional-Scala]] _scribed by_ William Chen
 - [[Internal control flow | Internal-Control-Flow]] _scribed by_
 - [[Object-oriented Scala | Object-Oriented-Scala]] _scribed by_ Milo Han
