@@ -19,11 +19,15 @@ _To sign up as a scribe, edit this page and add your name to a topic._
 ## Resources
 - [[Assignment HOWTO| Assignment-HOWTO]]
 
+### Scala resources
+   - [[Installing Scala | Installing-Scala]]
+
 ### Git resources
    - [Learning Git](https://try.github.io/levels/1/challenges/1) -- a quick Git tutorial
    - [Sourcetree](https://www.sourcetreeapp.com/) -- an excellent (and free!) graphical Git client for Windows and Mac
    - [git Magic](http://www-cs-students.stanford.edu/~blynn/gitmagic/book.pdf) -- a good online book about Git. 
    - [Learn Git Branching](http://pcottle.github.io/learnGitBranching/index.html) -- a game-based tutorial for Git. It's fun!
    - [More Git and GitHub secrets](http://zachholman.com/talk/more-git-and-github-secrets/)
+
 
 
