@@ -99,7 +99,8 @@ http://download.scala-ide.org/sdk/lithium/e44/scala211/stable/site
   1. In the next box, expand the "Scala IDE plugins (incubation)" option, then check the box for "ScalaTest for Scala IDE"
   1. Click through all the mumbo-jumbo until you have to restart the IDE.
 
-#### [Increase the heap size](http://wiki.eclipse.org/FAQ_How_do_I_increase_the_heap_size_available_to_Eclipse%3F)
+#### Increase the heap size
+Follow [these instructions](http://wiki.eclipse.org/FAQ_How_do_I_increase_the_heap_size_available_to_Eclipse%3F) to increase the heap size.
 
 #### Set the Eclipse encoding to UTF-8. 
       1. In the Preferences pane, select General → Workspaces
