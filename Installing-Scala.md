@@ -89,6 +89,8 @@ There are a few things you should do:
        4. For the JRE name, use: Java 1.8
 
 #### Add ScalaTest to the IDE
+_Depending on your version of ScalaIDE, you may or may not need to add ScalaTest to the IDE._
+
   1. Go to Help → Install new software...
   1. Click the Add.. button (at the top right of the dialog)
   1. In the pop-up box, write "ScalaIDE" for `Name` and use the following URL for `Location`
