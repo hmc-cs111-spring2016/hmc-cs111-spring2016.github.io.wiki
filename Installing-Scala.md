@@ -50,19 +50,7 @@ scala>
 If it looks like this, you're all good.
 
 
-### For archlinux
-_By Adam Dunlap (Fall 2015)_
 
-This is approximately how I got scala to work on the command line
-
- 1. Install sbt, scala, jdk8-openjdk, and vim-scala-git (vim-scala-git is an AUR package but isn't required)
- 1. Fork and clone the github repo
- 1. Navigate to the directory with `build.sbt` (in this assignment, that's the `labs` directory)
- 1. Run `sbt`
- 1. In the sbt command prompt, run something like `testOnly org.scalalabs.basic.lab01.HelloWorldExerciseTest`
-
-Some other notes:
- * For me, intalling jdk8-openjdk left the `java` binary as java 7 (the java binary is provided by java-runtime-common and is just a symlink to the java provided by jre7-openjdk). I put another symlink earlier in my PATH that pointed to java8's java. I'm not sure if this is necessary because things appear to work when I later removed it but if java 8 problems appear this may be the cause
 ## Install sbt
 `sbt` stands for Scala Build Tool. It's an internal DSL for managing a project's dependencies, build configurations, etc. We'll occasionally use it in class. Follow the [instructions on sbt's webpage](http://www.scala-sbt.org/download.html) to install it.
 
@@ -117,3 +105,17 @@ http://download.scala-ide.org/sdk/lithium/e44/scala211/stable/site
       1. In the Preferences pane, select General → Workspaces
       2. Set "Text file encoding" to "Other:" "UTF-8"
 
+
+## For archlinux
+_By Adam Dunlap (Fall 2015)_
+
+This is approximately how I got scala to work on the command line
+
+ 1. Install sbt, scala, jdk8-openjdk, and vim-scala-git (vim-scala-git is an AUR package but isn't required)
+ 1. Fork and clone the github repo
+ 1. Navigate to the directory with `build.sbt` (in this assignment, that's the `labs` directory)
+ 1. Run `sbt`
+ 1. In the sbt command prompt, run something like `testOnly org.scalalabs.basic.lab01.HelloWorldExerciseTest`
+
+Some other notes:
+ * For me, intalling jdk8-openjdk left the `java` binary as java 7 (the java binary is provided by java-runtime-common and is just a symlink to the java provided by jre7-openjdk). I put another symlink earlier in my PATH that pointed to java8's java. I'm not sure if this is necessary because things appear to work when I later removed it but if java 8 problems appear this may be the cause
