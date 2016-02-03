@@ -1,11 +1,12 @@
 ## Summary
-_Write a brief summary of what we did today._
+Today, we used design-thinking. People have latent needs, and we need to _listen_ to people and _empathize_ with them to see what they need.
 
 ## What can we take away?
 _Write one or more specific ideas / concepts / skills you took away from today's class._
 
 ## Specific notes
-_Replace this text with some fairly detailed notes that you took. The notes should roughly follow the order in which we did things in class. Feel free to refer to the slides in the notes._
+* Discussion of Ben's interview with Andrew
+   * Broad questions. Ask about computers, and let the interviewee define them.
 
 ## How might we use today's class to help us with the project?
 _Write one or more specific thoughts you had about a DSLs project, as a result from today's class._
