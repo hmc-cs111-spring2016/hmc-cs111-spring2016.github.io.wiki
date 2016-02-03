@@ -5,8 +5,27 @@ We discussed the process of learning a new language and then introduced Scalia a
 Scalia Test will be very useful to test our code. Everything in Scalia is immutable by default. By careful when you let Scalia infer the type of a variable because it may not be what you want. Use Scala build tool so you don't have to manually recompile and run every time you update your code.
 
 ## Specific notes
-**What are the first things we want to know?**
+**What are the first things we want to know when learning a language?**
++ How is it similar or different than languages we know?
++ How to write a basic program like "Hello World".
++ If there is documentation and what its format is.
++ Basic syntax. 
++ Paradigms
++ What is it good at/bad at/ commonly used for.
++ Performance.
++ Error Handling.
++ Common conventions and example cases.
+
 **How do we build up expertise in a language?**
++ Use it.
++ Refer to documentation.
++ Tutorials.
++ Look at examples.
++ Stack Overflow!
++ Translate programs from other languages.
++ Read a book.
++ Write common programs like sorts, searches, data structures.
+
 **What's the experience of learning a new language? How does it feel?**
 **Why was Scala made?**
 **What is the "Scalia Philosophy"?**
