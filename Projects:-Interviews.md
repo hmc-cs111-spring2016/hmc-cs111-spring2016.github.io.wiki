@@ -39,15 +39,32 @@ Scalia Test will be very useful to test our code. Everything in Scalia is immuta
 Scalia is the only mainstream language meant to implement DSLs. It combines functional and object oriented programming so that you can choose the right tool for the what you are building. Scala stands for **Sca**lable **la**nguage, because is Scala it is easy to start small and then expand. There are many different level of Scala in which you can work and then add more and more.
  
 **What is the "Scalia Philosophy"?**
+
+Scala's philosophy seems to be "There is no one right way" (my idea, not something stated in class).
+It gives you many different tools and many different ways to accomplish the same thing. You can use functional programming or object oriented programming, mutable variables or immutable variables, any subset of the testing DSLs to check your code.
+
 **Key points of the Scala Demo**
+
+The default everywhere in Scala is immutability and it is functional by default. Scala does this so that it is easier to reason about a program, there are no side effects of calling a function.
+
 **Where are the DSLs**
 **Read-eval-print loop (REPL)**
 **Values**
 **Variables**
 **Programs**
+
+
 **Function syntax**
+
+All functions must be written in an object or a class. If you only plan to ever create one instance of a class, you should make it an object. The program will infer the return type, but you can specify it. If a function is recursive you must specify the return type. You must declare the type of the parameters for a function.
+
 **sbt**
+
+Scala build tool (or sbt) can be run in terminal so that when you save your code, it automatically recompiles and reruns. All you need to do is type ~run so that it reruns continuously.
+
 **Testing**
+
+There is an entire library of different DSLs created to test Scala code, based on different people's perspectives of how the testing should be done. Feel free to make use of one or more to make checking your code easier.
 
 
 ## How might we use today's class to help us with the project?
