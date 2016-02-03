@@ -5,7 +5,21 @@ We discussed the process of learning a new language and then introduced Scalia a
 Scalia Test will be very useful to test our code. Everything in Scalia is immutable by default. By careful when you let Scalia infer the type of a variable because it may not be what you want. Use Scala build tool so you don't have to manually recompile and run every time you update your code.
 
 ## Specific notes
-_Replace this text with some fairly detailed notes that you took. The notes should roughly follow the order in which we did things in class. Feel free to refer to the slides in the notes._
+**What are the first things we want to know?**
+**How do we build up expertise in a language?**
+**What's the experience of learning a new language? How does it feel?**
+**Why was Scala made?**
+**What is the "Scalia Philosophy"?**
+**Key points of the Scala Demo**
+**Where are the DSLs**
+**Read-eval-print loop (REPL)**
+**Values**
+**Variables**
+**Programs**
+**Function syntax**
+**sbt**
+**Testing**
+
 
 ## How might we use today's class to help us with the project?
 As we think about developing our own DSL, we need to remember questions that we ask when learning a new language and try to provide answers to these questions for users of our DSL. If possible, we want to remove the frustration that often comes with learning a new language when users know what they want to say but not how to say it. We will be writing our DSLs in Scalia, so we need to understand what we can and cannot do with Scalia, how to test our code. We need pay attention to how Scalia differs from other languages we have used so that we don't create buggy code.
