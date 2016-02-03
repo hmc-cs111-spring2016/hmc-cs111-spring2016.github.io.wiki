@@ -25,6 +25,7 @@ Today, we used design-thinking. People have latent needs, and we need to _listen
    * Surprising things we heard in our interviews
    * There are different kinds of interfaces: physical (voice to text vs pressing buttons) and the actual language, which may show up in some projects, but our focus is linguistic innovation
    * "Is-it-a-DSL" game: these problems can often be solved by DSLs, so there are DSL ideas implicit in a lot of these interviews.
+
 ## How might we use today's class to help us with the project?
 * Today's class focused on problems, rather than solutions. We can use what we learned in today's class to get a user-centric view of what problems they have, so that we know what we should be designing solutions for.
 
