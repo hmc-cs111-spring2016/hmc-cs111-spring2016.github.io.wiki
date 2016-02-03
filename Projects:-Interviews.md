@@ -50,6 +50,7 @@ The default everywhere in Scala is immutability and it is functional by default.
 **Where are the DSLs**
 
 There were three DSLs buried in the Demo:
+
 1. Using Bash in the terminal. This is a DSL that lets us navigate through directories and run other programs from the terminal very easily.
 2. sbt is a program that makes testing a program easier because every time you modify your code, sbt recognizes if you re-save and automatically recompiles and runs your program.
 3. SalaTest is a collection of DSLs created to test Scala code. Each creator implemented their own idea of what a good test should look like, but all attempt to make testing easier for programmers in Scala.
