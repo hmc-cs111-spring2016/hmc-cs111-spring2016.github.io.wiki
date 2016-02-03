@@ -27,7 +27,17 @@ Scalia Test will be very useful to test our code. Everything in Scalia is immuta
 + Write common programs like sorts, searches, data structures.
 
 **What's the experience of learning a new language? How does it feel?**
++ Comparison based.
++ Sometimes frustrating, other times liberating.
++ Overwhelming - there are so many unknown terms.
++ Fear - even if it works did you do it the "right" way?
++ I know what I want to say but not how to say it.
++ Generating more questions than answers.
+
 **Why was Scala made?**
+
+Scalia is the only mainstream language meant to implement DSLs. It combines functional and object oriented programming so that you can choose the right tool for the what you are building. Scala stands for **Sca**lable **la**nguage, because is Scala it is easy to start small and then expand. There are many different level of Scala in which you can work and then add more and more.
+ 
 **What is the "Scalia Philosophy"?**
 **Key points of the Scala Demo**
 **Where are the DSLs**
