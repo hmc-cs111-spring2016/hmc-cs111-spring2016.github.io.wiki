@@ -41,22 +41,41 @@ Scalia is the only mainstream language meant to implement DSLs. It combines func
 **What is the "Scalia Philosophy"?**
 
 Scala's philosophy seems to be "There is no one right way" (my idea, not something stated in class).
-It gives you many different tools and many different ways to accomplish the same thing. You can use functional programming or object oriented programming, mutable variables or immutable variables, any subset of the testing DSLs to check your code.
+It gives you many different tools and many different ways to accomplish the same thing. You can use functional programming or object oriented programming, mutable variables or immutable variables, and any subset of the testing DSLs to check your code.
 
 **Key points of the Scala Demo**
 
-The default everywhere in Scala is immutability and it is functional by default. Scala does this so that it is easier to reason about a program, there are no side effects of calling a function.
+The default everywhere in Scala is immutability and it is functional by default. Scala does this so that it is easier to reason about a program, there are no side effects of calling a function. 
 
 **Where are the DSLs**
+There were three DSLs buried in the Demo:
+1 Using Bash in the terminal. This is a DSL that lets us navigate through directories and run other programs from the terminal very easily
+2 sbt is a program that makes testing a program easier because every time you modify your code, sbt recognizes if you re-save and automatically recompiles and runs your program.
+3 SalaTest is a collection of DSLs created to test Scala code. Each creator implemented their own idea of what a good test should look like, but all attempt to make testing easier for programmers in Scala.
+
 **Read-eval-print loop (REPL)**
+
+???
+
 **Values**
+
+Default data type. This is immutable, so if you use Val x = 1, then x = 2 will throw an error.
+
 **Variables**
+
+User specified data type that makes a variable mutable. Var x = 1, followed by x = 2 will not throw an error. Use this data type if possible!
+
 **Programs**
 
+If you have a program that will do several things you must use 
+>Object programName {   def main(args: variableType) = { .... }   }
+
+However, if your program will only be doing one thing, you can use: 
+>Object programName extends App{ //main function code no method needed }
 
 **Function syntax**
 
-All functions must be written in an object or a class. If you only plan to ever create one instance of a class, you should make it an object. The program will infer the return type, but you can specify it. If a function is recursive you must specify the return type. You must declare the type of the parameters for a function.
+All functions must be written in an object or a class. If you only plan to ever create one instance of a class, you should make it an object. The program will infer the return type, but you can specify it. If a function is recursive you must specify the return type. You must declare the type of the parameters for a function. Function calls do not require ().
 
 **sbt**
 
