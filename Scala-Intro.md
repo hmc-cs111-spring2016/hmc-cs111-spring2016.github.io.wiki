@@ -57,7 +57,7 @@ There were three DSLs buried in the Demo:
 
 **Read-eval-print loop (REPL)**
 
-???
+You can write Scala code in the terminal and run it in the same way you can write and run Python code in the terminal.
 
 **Values**
 
