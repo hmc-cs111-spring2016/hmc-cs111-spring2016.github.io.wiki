@@ -7,6 +7,7 @@ _To sign up as a scribe, edit this page and add your name to a topic._
 - [[Fluency | Fluency]] _scribed by_ Emma Meersman
 - [[Scala intro | Scala-Intro]] _scribed by_ Rebekah Justice
 - [[Projects: Interviews | Projects:-Interviews]] _scribed by_ Josh Petrack
+- [[Discussion: Language design & Scala | Language-Design-&-Scala]] _scribed by_
 - [[Functional Scala | Functional-Scala]] _scribed by_ William Chen
 - [[Internal control flow | Internal-Control-Flow]] _scribed by_
 - [[Object-oriented Scala | Object-Oriented-Scala]] _scribed by_ Milo Han
@@ -14,7 +15,6 @@ _To sign up as a scribe, edit this page and add your name to a topic._
 - [[Extensibility: Expression Problem | Expression-Problem]] _scribed by_
 - [[Language architecture and parsing | Architecture-and-Parsing]] _scribed by_
 - [[Models of computation | Models-of-computation]] _scribed by_ Joshua Landgraf
-- [[Lessons and plans | Lessons-and-plans]] _scribed by_
 
 ## Resources
 - [[Assignment HOWTO| Assignment-HOWTO]]
