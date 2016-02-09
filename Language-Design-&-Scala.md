@@ -1,8 +1,7 @@
 ## Summary
-_Write a brief summary of what we did today._
+We talked about language design and what constitutes fluency in a language.
 
 ## What can we take away?
-We talked about language design and what constitutes fluency in a language.
 Some key takeaways were:
 + Fluency in a language roughly means how easy it is to express an idea in the language.
 + Ease of use of a programming language is very much influenced by the user's prior background including their culture, experiences and even their native, natural language. For this reason it is usually impossible to satisfy all users of a single language.
@@ -45,12 +44,12 @@ Some key takeaways were:
     - Not possible for tools to be perfect for all users becuase they come from different backgrounds
 + Tradeoff of easy to read vs easy to write
 
-####LAB TIME !!
+#### LAB TIME !!
 
 ## How might we use today's class to help us with the project?
 Today's class will help with overall language design in our projects. When you are making a design decision in your DSL, take into account how it will affect the user's ability to read and write in your language. This very much depends on who your user is because different users have different backgrounds and preconceptions. What is easier for you will not always be easier for someone else.
 
 ## How does it relate to...?
-_Write one or more things you've seen (in other classes, in jobs, in life) that connects to today's class._
+The idea that previous user experience affect how they learn is a key concept in all areas of design. Receiving user feedback is essential to designing not just a language but any product because the creator does not always hold the same beliefs as the user.
 
 ## Materials
