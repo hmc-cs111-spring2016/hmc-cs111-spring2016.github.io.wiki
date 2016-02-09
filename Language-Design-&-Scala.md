@@ -1,5 +1,5 @@
 ## Summary
-We talked about language design and what constitutes fluency in a language.
+We talked about language design and what constitutes fluency in a language. What makes a language easy to use?
 
 ## What can we take away?
 Some key takeaways were:
