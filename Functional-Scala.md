@@ -14,4 +14,5 @@ _Write one or more specific thoughts you had about a DSLs project, as a result f
 _Write one or more things you've seen (in other classes, in jobs, in life) that connects to today's class._
 
 ## Materials
-   +[Scala style guide](http://docs.scala-lang.org/style/method-invocation.html) for calling methods
+
+   + [Scala style guide](http://docs.scala-lang.org/style/method-invocation.html) for calling methods
