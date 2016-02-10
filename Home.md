@@ -9,7 +9,7 @@ _To sign up as a scribe, edit this page and add your name to a topic._
 - [[Projects: Interviews | Projects:-Interviews]] _scribed by_ Josh Petrack
 - [[Discussion: Language design & Scala | Language-Design-&-Scala]] _scribed by_ Daniel Cogan
 - [[Functional Scala | Functional-Scala]] _scribed by_ William Chen
-- [[Internal control flow | Internal-Control-Flow]] _scribed by_
+- [[Internal control flow | Internal-Control-Flow]] _scribed by_ Amit Maor
 - [[Object-oriented Scala | Object-Oriented-Scala]] _scribed by_ Milo Han
 - [[Extensibility: traits | Traits]] _scribed by_
 - [[Extensibility: Expression Problem | Expression-Problem]] _scribed by_
