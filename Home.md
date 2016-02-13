@@ -11,7 +11,7 @@ _To sign up as a scribe, edit this page and add your name to a topic._
 - [[Functional Scala | Functional-Scala]] _scribed by_ William Chen
 - [[Internal control flow | Internal-Control-Flow]] _scribed by_ Amit Maor
 - [[Object-oriented Scala | Object-Oriented-Scala]] _scribed by_ Milo Han
-- [[Extensibility: traits | Traits]] _scribed by_
+- [[Extensibility: traits | Traits]] _scribed by_ Aaron Stringer-Usdan
 - [[Extensibility: Expression Problem | Expression-Problem]] _scribed by_
 - [[Language architecture and parsing | Architecture-and-Parsing]] _scribed by_
 - [[Models of computation | Models-of-computation]] _scribed by_ Joshua Landgraf
