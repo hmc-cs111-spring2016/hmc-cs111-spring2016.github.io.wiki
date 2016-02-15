@@ -5,8 +5,9 @@ Control flow! We are talking all about *adding control flow to languages that do
 
 ## What can we take away?
 _Write one or more specific ideas / concepts / skills you took away from today's class._
+
 Ways to impact control flow in Scala:
-- functions/calls
+- functions/calls/returns
 - next-line operators like ;
 - loops like while, do/while
 - if/else
