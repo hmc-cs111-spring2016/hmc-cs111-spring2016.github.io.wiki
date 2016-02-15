@@ -14,6 +14,8 @@ Ways to impact control flow in Scala:
 - comprehensions
 - pattern matching and match/case
 - goto
+- exceptions
+- stach smashing and buffer overflows (please don't do this, haha)
 
 ## Specific notes
 - We discussed IfThisThenThat as a DSL (spoiler: it's a DSL)
