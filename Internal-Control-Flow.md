@@ -16,6 +16,7 @@ Ways to impact control flow in Scala:
 - goto
 - exceptions
 - stach smashing and buffer overflows (please don't do this, haha)
+- continuations and coroutines
 
 ## Specific notes
 - We discussed IfThisThenThat as a DSL (spoiler: it's a DSL)
@@ -30,6 +31,7 @@ Ways to impact control flow in Scala:
 _Write one or more specific thoughts you had about a DSLs project, as a result from today's class._
 
 ## How does it relate to...?
-_Write one or more things you've seen (in other classes, in jobs, in life) that connects to today's class._
+This looks a lot like the control flow stuff we did in CS131! Both classes made us think about how to manipulate the way the compiler/interpreter/whatever looks at the code so that a specific order of operations occurs.
 
 ## Materials
+We used our computers and the lab that Ben posted (is this what this question means?).
