@@ -12,9 +12,8 @@ The program papers over abstractions of various APIs with another abstraction, t
 _Write one or more specific ideas / concepts / skills you took away from today's class._
 
 ## Specific notes
-_Replace this text with some fairly detailed notes that you took. The notes should roughly follow the order in which we did things in class. Feel free to refer to the slides in the notes._
 - We discussed simple techniques for adding fluency, including adding names (for functions), adding whitespace as a control flow method (a la Python), function composition, and method chaining (a la Java).
-
+- We discussed techniques for "hiding the host language", and looked at Scala code as an example. By using infix operators, redefining/overloading operators, and using by-name parameters in Scala (called closures: a block of code whose execution is delayed until some later time), we can hide the "Scala-ness" of Scala. Some languages support this ability more than others.
 
 ## How might we use today's class to help us with the project?
 _Write one or more specific thoughts you had about a DSLs project, as a result from today's class._
