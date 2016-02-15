@@ -11,8 +11,8 @@ We'll use GitHub as a submission and critique system. Here's how it works:
 
 Here's a diagram of the process (click to embiggen):
 
-<a href="https://github.com/hmc-cs111-fall2015/hmc-cs111-fall2015.github.io/blob/master/workflow.png">
-<img width="50%" src="https://github.com/hmc-cs111-fall2015/hmc-cs111-fall2015.github.io/blob/master/workflow.png" />
+<a href="https://raw.githubusercontent.com/hmc-cs111-spring2016/hmc-cs111-spring2016.github.io/master/workflow.png">
+<img width="50%" src="https://raw.githubusercontent.com/hmc-cs111-spring2016/hmc-cs111-spring2016.github.io/master/workflow.png" />
 </a>
 
 The rest of this document contains a more detailed version of these instructions.
