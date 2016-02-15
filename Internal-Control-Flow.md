@@ -1,8 +1,11 @@
 ## Summary
 _Write a brief summary of what we did today._
+
 Control flow! We are talking all about *adding control flow to languages that don't have them* necessarily.
 We also discussed IfThisThenThat as a DSL (spoiler: it's a DSL)
+
 ifttt domain: everything that is web reachable
+
 The program papers over abstractions of various APIs with another abstraction, to make it easier for people to do exactly what they want.
 
 ## What can we take away?
