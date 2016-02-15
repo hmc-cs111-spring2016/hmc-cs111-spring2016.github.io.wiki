@@ -14,7 +14,7 @@ _Write one or more specific ideas / concepts / skills you took away from today's
     - The program papers over abstractions of various APIs with another abstraction, to make it easier for people to do exactly what they want.
 - We discussed simple techniques for adding fluency, including adding names (for functions), adding whitespace as a control flow method (a la Python), function composition, and method chaining (a la Java).
 - We discussed techniques for "hiding the host language", and looked at Scala code as an example. By using infix operators, redefining/overloading operators, and using by-name parameters in Scala (called closures: a block of code whose execution is delayed until some later time), we can hide the "Scala-ness" of Scala. Some languages support this ability more than others.
-
+    - Closures to define control flow structures: we looked at code that was not idiomatic Scala (relying on mutability unnecessarily): a while loop from i = 1 to 10, printing out the even numbers. We wanted to transform "while" to "loop_until" which doesn't exist in Scala. From here we transitioned to today's lab: writing small control flow ideas like "loop_until" in Scala.
 ## How might we use today's class to help us with the project?
 _Write one or more specific thoughts you had about a DSLs project, as a result from today's class._
 
