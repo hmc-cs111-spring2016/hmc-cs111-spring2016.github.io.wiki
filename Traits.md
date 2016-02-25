@@ -39,6 +39,24 @@ This approach does let you write the logging behavior just once, but it doesn't 
 ### Logging as a trait, using inheritance
 When all we had was a single `log` method, the only difference in the code between this and the previous approach was the replacement of "class" with "trait".
 
+##### What benefits does this approach have?
+Compared with logging in a separate class, logging as a trait isn't terribly much better if we use inheritance, although in this case we would be able to inherit from a base class as well as the logging trait.
+
+### Logging as a trait, using composition
+Rather than extending the logging trait, when a class needs logging behavior we give it a logger. At first this probably seems a ridiculous proposition, since as we've established we can't instantiate traits. However, it is possible to create anonymous objects and have them extend traits, and that's what we do here. First we provide a field to store a logger object in the class that needs the logging behavior, and then we, for example, pass an anonymous object to the constructor. For convenience we might pass that by default, in which case the class signature might look something like this:
+```Scala
+class Store(initialStock: Int, val logger: Logger = new Logger{})
+```
+
+##### What benefits does this approach have?
+In the previous approach, since the class inherits from the logger trait, the class _is a_ logger. Sometimes this might make sense but for the most part we only want a class to have logging behavior, and not be of type logger. This approach lets us do just that by getting logging behavior without inheriting it.
+
+### Extending a trait
+I forgot to take notes explicitly for this part, but most of the important stuff ended up in my notes for the next section. Feel free to add anything I missed.
+
+### Mixins: Multiple extensions to traits
+
+
 
 ## How might we use today's class to help us with the project?
 _Write one or more specific thoughts you had about a DSLs project, as a result from today's class._
