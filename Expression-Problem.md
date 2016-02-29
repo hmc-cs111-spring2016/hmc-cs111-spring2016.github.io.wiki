@@ -34,8 +34,18 @@ _Replace this text with some fairly detailed notes that you took. The notes shou
         * OOP: The exact same as how we implemented it in the original package, but just with wildebeest functionality
         * Functional: a bit trickier. Give it a wildebeest case that has a result, otherwise just call the old version of eat and speak. Note that if we added more animals in new packages, we would keep having to have this calls to old versions, which would get quickly obnoxious
      * Moral of the story is that oop is better for adding more data
-
-
+* What about adding more functionality?
+     * Let's give the animals the option to play
+     * Functional: just add a new function and then you can call it
+     * OOP: Huh. We're is kinda stumped. There is no way to do this and have all the types work out. 
+* The expression problem: One person wants to add a new noun, another wants to add a new verb, and a third person wants to safely combine that new noun and new verb
+     * Safe means no casting types
+     * Helps us to understand how extensible our code is in the dimensions of data and function
+     * Functional can extend in both directions, which oop decomp is incapable of
+* Solution: the Visitor Pattern...... (entire class groans in response because it is such a pain)
+     * have to bake this in for the language to be decomposable
+     * whereas you don't have to bake it in for the functional decomp method
+* 
 
 ## How might we use today's class to help us with the project?
 _Write one or more specific thoughts you had about a DSLs project, as a result from today's class._
