@@ -26,7 +26,14 @@ _Replace this text with some fairly detailed notes that you took. The notes shou
         * What about both...? Will discuss later!!
     * Sealed classes can't be extended in other places. 
          * Not the same as private. Private means nobody else can use it whereas sealed can be used but can't be extended
-
+* Let's try to extend this code with wildebeest!!!!
+    * It eats grazingly and it speaks moo (I don't think that's for real but OK)
+    * (apparently they make a "Merrrr" sound)
+    * Now, to extend it, we'll have to make our own package to extend
+    * And go!
+        * OOP: The exact same as how we implemented it in the original package, but just with wildebeest functionality
+        * Functional: a bit trickier. Give it a wildebeest case that has a result, otherwise just call the old version of eat and speak. Note that if we added more animals in new packages, we would keep having to have this calls to old versions, which would get quickly obnoxious
+     * Moral of the story is that oop is better for adding more data
 
 
 
