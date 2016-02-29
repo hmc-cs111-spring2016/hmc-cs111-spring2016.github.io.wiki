@@ -45,6 +45,12 @@ _Replace this text with some fairly detailed notes that you took. The notes shou
 * Solution: the Visitor Pattern...... (entire class groans in response because it is such a pain)
      * have to bake this in for the language to be decomposable
      * whereas you don't have to bake it in for the functional decomp method
+     * Scala tries to solve this problem with as few caveats as possible.
+* Treatment of data and behavior as interchangeable is strength and achilles heel of CS and math
+* So what if we want to combine the play function and wildebeest, we use the functional decomp. 
+
+WE ARE NOW THE PLAYING WILDEBEESTS!!!!!!!!! (we two-step)
+
 * 
 
 ## How might we use today's class to help us with the project?
