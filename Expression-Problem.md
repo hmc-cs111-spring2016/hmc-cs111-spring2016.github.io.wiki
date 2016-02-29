@@ -6,6 +6,27 @@ _Write one or more specific ideas / concepts / skills you took away from today's
 
 ## Specific notes
 _Replace this text with some fairly detailed notes that you took. The notes should roughly follow the order in which we did things in class. Feel free to refer to the slides in the notes._
+* Is this a DSL: the Virtual Glass project, the glass blowing simulator 
+    * This guy was hired by MIT and he required that they make a studio for his dad as part of negotiations. What a great guy.
+    * Tool that lets you describe how to place glass rods so you know what patterns the glass will make when finished and melted into a specific shape
+    * DSL for creative prototyping
+    * This DSL is primarily data
+* Back to our animal example from last time!
+    * Kangaroos actually make a low grunting or grumbling noise. Just a heads up.
+    * What's the best way to organize this behavior? classes, etc
+    * Object decomposition vs functional decomposition
+        * Object decomp: Call a method on our animal data. This code has to work equally well for any type of animal we could give
+        * Functional decomp: rather than call a method, we pass the animal data to a function. 
+             * Describing only data without a lot of extra behavior. 
+             * Get toString, pattern matching, etc for free. 
+             * Using case classes
+    * What if we wanted to extend the world? Either by adding an animal or behavior? 
+        * More data, use object. More behavior, use functional.
+        * What about both...? Will discuss later!!
+
+
+
+
 
 ## How might we use today's class to help us with the project?
 _Write one or more specific thoughts you had about a DSLs project, as a result from today's class._
