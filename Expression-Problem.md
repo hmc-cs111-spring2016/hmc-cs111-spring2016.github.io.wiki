@@ -48,10 +48,10 @@ _Replace this text with some fairly detailed notes that you took. The notes shou
      * Scala tries to solve this problem with as few caveats as possible.
 * Treatment of data and behavior as interchangeable is strength and achilles heel of CS and math
 * So what if we want to combine the play function and wildebeest, we use the functional decomp. 
-
-WE ARE NOW THE PLAYING WILDEBEESTS!!!!!!!!! (we two-step)
-
-* 
+* WE ARE NOW THE PLAYING WILDEBEESTS!!!!!!!!! (we two-step)
+* DSL Takeaways
+      * Use traits to mix in syntax (ex Scalatest)
+      * We prefer case classes over classes (abstract syntax tree and no visitor pattern)
 
 ## How might we use today's class to help us with the project?
 _Write one or more specific thoughts you had about a DSLs project, as a result from today's class._
