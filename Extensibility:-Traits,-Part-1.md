@@ -75,9 +75,9 @@ This lets us reuse many different pieces of behavior in one place, which we can'
 The basic idea is to keep the underlying implementation abstract as long as we can ("delay concretization"). In this example, we could start by making the `log` method abstract. Even when we do that, we can still define other methods in terms of the abstract `log` method. We talked more about thin interfaces in the class after this one.
 
 ## How might we use today's class to help us with the project?
-_Write one or more specific thoughts you had about a DSLs project, as a result from today's class._
+I'm not sure I've got anything to say here that Andrew didn't already say in the next set of notes. It's always good to make your code more modular (as long as it still works), and patterns such as mixins and thin interfaces really help with modularity.
 
 ## How does it relate to...?
-_Write one or more things you've seen (in other classes, in jobs, in life) that connects to today's class._
+It's always bothered me that you can't do in most languages exactly what mixins let you do in Scala. It's always seemed to me that if our code should be as modular as possible, then we should in theory be able to make a new class by slapping a lot of distinct pieces of behavior we already wrote on top of a "dumb" data structure, but that's not possible with traditional inheritance. It is possible with these techniques, and I appreciate that fact.
 
 ## Materials
