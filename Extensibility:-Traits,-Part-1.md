@@ -55,8 +55,24 @@ In the previous approach, since the class inherits from the logger trait, the cl
 I forgot to take notes explicitly for this part, but most of the important stuff ended up in my notes for the next section. Feel free to add anything I missed.
 
 ### Mixins: Multiple extensions to traits
+It's possible to extend many traits at once. If we extend multiple traits that all have an override method of the same name, then the class, trait, or object extending those traits will default to using the method defined in the trait that is written farthest to the right. For example, say we have
+```Scala
+class Foo extends Bar with Baz with FooBar
+```
+and `Bar`, `Baz`, and `FooBar` all have an override method called `fooBaz`, then
+```Scala
+myFoo = new Foo()
+println(myFoo.fooBaz)
+```
+will print whatever we get using the `fooBaz` method defined in the trait `FooBar`.
 
+In general, if traits are written well, we shouldn't ever need to extend two traits with methods of the same name. This has to do with the idea that traits should have orthogonal behavior, which we talked about more in the class after this one (so have a look at the next set of notes to read more about that).
 
+##### What benefits does this approach have?
+This lets us reuse many different pieces of behavior in one place, which we can't do with inheritance, and can't do at all in languages like Java (at least not this elegantly).
+
+### Logging as a thin interface
+The basic idea is to keep the underlying implementation abstract as long as we can ("delay concretization"). In this example, we could start by making the `log` method abstract. Even when we do that, we can still define other methods in terms of the abstract `log` method. We talked more about thin interfaces in the class after this one.
 
 ## How might we use today's class to help us with the project?
 _Write one or more specific thoughts you had about a DSLs project, as a result from today's class._
