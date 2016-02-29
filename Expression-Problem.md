@@ -12,18 +12,20 @@ _Replace this text with some fairly detailed notes that you took. The notes shou
     * DSL for creative prototyping
     * This DSL is primarily data
 * Back to our animal example from last time!
-    * Kangaroos actually make a low grunting or grumbling noise. Just a heads up.
+    * (Kangaroos actually make a low grunting or grumbling noise. Just a heads up.)
     * What's the best way to organize this behavior? classes, etc
     * Object decomposition vs functional decomposition
         * Object decomp: Call a method on our animal data. This code has to work equally well for any type of animal we could give
+             * If you don't override functionality, immediately an error about not having enough info.
         * Functional decomp: rather than call a method, we pass the animal data to a function. 
              * Describing only data without a lot of extra behavior. 
              * Get toString, pattern matching, etc for free. 
-             * Using case classes
+             * Using case classes. If one of these is not defined in our function defs, then we will have a runtime error relating to not being able to pattern match correctly.
     * What if we wanted to extend the world? Either by adding an animal or behavior? 
         * More data, use object. More behavior, use functional.
         * What about both...? Will discuss later!!
-
+    * Sealed classes can't be extended in other places. 
+         * Not the same as private. Private means nobody else can use it whereas sealed can be used but can't be extended
 
 
 
