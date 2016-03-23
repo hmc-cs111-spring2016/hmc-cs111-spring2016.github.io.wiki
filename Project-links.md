@@ -4,3 +4,4 @@ Add links to your project's code repository here:
    + William Chen: https://github.com/williumchen/py-disk-jockey
    + Hannah Young: https://github.com/younghkb/movement
    + Amit Maor: https://github.com/amitmaordsl/project-code
+   + Emma Meersman: https://github.com/emeersman/tasting-notes
