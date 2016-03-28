@@ -8,3 +8,4 @@ Add links to your project's code repository here:
    + Andrew Fishberg: https://github.com/afishberg/binary-star-alpha
    + Josh Petrack: https://github.com/jpetrack/projectcode
    + Joshua Landgraf: https://github.com/JoshuaLandgraf/ParallelVector
+   + Josh Kutsko: https://github.com/jkutsko/Code
