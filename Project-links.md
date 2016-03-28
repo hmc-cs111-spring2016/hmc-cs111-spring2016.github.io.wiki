@@ -7,3 +7,4 @@ Add links to your project's code repository here:
    + Emma Meersman: https://github.com/emeersman/tasting-notes
    + Andrew Fishberg: https://github.com/afishberg/binary-star-alpha
    + Josh Petrack: https://github.com/jpetrack/projectcode
+   + Joshua Landgraf: https://github.com/JoshuaLandgraf/ParallelVector
