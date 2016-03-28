@@ -11,3 +11,4 @@ Add links to your project's code repository here:
    + Josh Kutsko: https://github.com/jkutsko/Code
    + Rebekah Justice: https://github.com/rjustice05/CourseScheduler
    + Milo Han: https://github.com/milohan/sheet-music-gen
+   + Aaron Stringer-Usdan: https://github.com/Arc11295/tab-checker
